@@ -1,5 +1,12 @@
 # Hotel OTA Intelligence Platform (Architecture Showcase)
 
+**Beyond Scraping. Into Pricing Intelligence.**
+
+![status: Completed Internship](https://img.shields.io/static/v1?label=status&message=Completed%20Internship&color=c98d28&style=flat)
+![license: Proprietary | Source Excluded](https://img.shields.io/static/v1?label=license&message=Proprietary%20%7C%20Source%20Excluded&color=9b2c1d&style=flat)
+![mode: Sanitized | Docs Only](https://img.shields.io/static/v1?label=mode&message=Sanitized%20%7C%20Docs%20Only&color=2e6f4e&style=flat)
+![stack: Django | Selenium | Playwright](https://img.shields.io/static/v1?label=stack&message=Django%20%7C%20Selenium%20%7C%20Playwright&color=9c4e18&style=flat)
+
 A sanitized portfolio showcase documenting a Django-based hotel pricing and commercial-intelligence platform. It collects dated hotel price references from Google Hotels, runs deeper offer extraction from supported OTAs, and stores normalized results for commercial comparison and coupon recommendations.
 
 > **Repository notice:** This is a documentation and showcase repository only. Proprietary source code, credentials, database files, generated scraping outputs, internal recipient lists, and third-party scraper adapters are intentionally excluded.
