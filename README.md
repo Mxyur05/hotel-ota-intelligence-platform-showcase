@@ -21,22 +21,41 @@ A sanitized portfolio showcase documenting a Django-based hotel pricing and comm
 ## Technology Stack
 
 | Layer | Technologies |
-|---|---|
+| --- | --- |
 | Backend & UI | Python, Django, Django Templates, HTML, CSS, JavaScript |
 | Browser Automation | Selenium, WebDriver Manager, Playwright |
-| Data Handling | JSON, `openpyxl` |
+| Data Handling | JSON, openpyxl |
 | Database | PostgreSQL (production), SQLite (local fallback) |
-| Deployment | Gunicorn, WhiteNoise, `dj-database-url` |
+| Deployment | Gunicorn, WhiteNoise, dj-database-url |
+
 ## High-Level Workflow
 
 ```mermaid
 flowchart LR
-    A[User / Saved Batch] --> B[Selenium: Google Hotels Fetcher]
-    B --> C[RMS-Style JSON<br/>output/google_hotels/]
-    C --> D[Django Import & Metadata Save]
-    D --> E[Playwright: Deep OTA Engine]
-    E --> F[Normalize Rates &<br/>Coupon Recommendation]
-    F --> G[Dashboard, Logs & SMTP Alerts]
+    A["User / Saved Batch"] --> B["Selenium: Google Hotels Fetcher"]
+    B --> C["RMS-Style JSON<br/>output/google_hotels/"]
+    C --> D["Django Import & Metadata Save"]
+    D --> E["Playwright: Deep OTA Engine"]
+    E --> F["Normalize Rates &<br/>Coupon Recommendation"]
+    F --> G["Dashboard, Logs & SMTP Alerts"]
+```
+
+## Showcase Repository Structure
+
+```text
+hotel-ota-intelligence-platform-showcase/
+├── docs/                           # Sanitized architecture & workflow notes
+├── deep_ota_scrapers/README.md     # Playwright deep-scrape module overview
+├── hotel_backend/README.md         # Django config & deployment overview
+├── hotels/README.md                # Models, views, batches & logs overview
+├── samples/sample_rates.json       # Fictional RMS-style & normalized schema
+├── .env.example                    # Placeholder environment variable template
+└── .gitignore                      # Excludes secrets, DBs & scraping outputs
+```
+
+## Reference Application Layout (Source Excluded)
+
+```text
 hotel_platform/
 ├── manage.py
 ├── requirements.txt
@@ -47,3 +66,4 @@ hotel_platform/
 ├── output/google_hotels/   # Generated RMS-style JSON snapshots (excluded)
 ├── db.sqlite3              # Local SQLite database (excluded)
 └── staticfiles/            # Collected static assets (excluded)
+```

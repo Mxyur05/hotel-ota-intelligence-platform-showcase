@@ -1,0 +1,40 @@
+{
+  "note": "Completely fictional sample schema for illustration only. Contains zero real hotel, client, or OTA data.",
+  "batch_id": "BATCH-SAMPLE-001",
+  "captured_at": "2026-10-23T12:30:00+05:30",
+  "hotel_name": "Sample Meridian Residency",
+  "check_in": "2026-11-14",
+  "check_out": "2026-11-15",
+  "currency": "INR",
+  "google_hotels_reference": [
+    {
+      "channel": "OTA-Alpha (Sample)",
+      "listed_rate": 4200,
+      "offer_url": "[https://example.invalid/offers/sample-alpha-101](https://example.invalid/offers/sample-alpha-101)"
+    },
+    {
+      "channel": "OTA-Beta (Sample)",
+      "listed_rate": 4550,
+      "offer_url": "[https://example.invalid/offers/sample-beta-204](https://example.invalid/offers/sample-beta-204)"
+    }
+  ],
+  "deep_scrape_result": {
+    "status": "completed",
+    "retry_attempted": false,
+    "normalized_offers": [
+      {
+        "channel": "OTA-Alpha (Sample)",
+        "base_rate": 4200,
+        "coupon_discount": 300,
+        "effective_rate": 3900
+      },
+      {
+        "channel": "OTA-Beta (Sample)",
+        "base_rate": 4550,
+        "coupon_discount": 0,
+        "effective_rate": 4550
+      }
+    ],
+    "recommended_action": "Match effective rate against OTA-Alpha sample benchmark or apply equivalent promo tier."
+  }
+}
