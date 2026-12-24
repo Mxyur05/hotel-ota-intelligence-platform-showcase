@@ -7,6 +7,8 @@
 ![mode: Sanitized | Docs Only](https://img.shields.io/static/v1?label=mode&message=Sanitized%20%7C%20Docs%20Only&color=2e6f4e&style=flat)
 ![stack: Django | Selenium | Playwright](https://img.shields.io/static/v1?label=stack&message=Django%20%7C%20Selenium%20%7C%20Playwright&color=9c4e18&style=flat)
 
+https://github.com/user-attachments/assets/9499284c-8783-40a7-9eb3-3e56e25ff032
+
 A sanitized portfolio showcase documenting a Django-based hotel pricing and commercial-intelligence platform. It collects dated hotel price references from Google Hotels, runs deeper offer extraction from supported OTAs, and stores normalized results for commercial comparison and coupon recommendations.
 
 > **Repository notice:** This is a documentation and showcase repository only. Proprietary source code, credentials, database files, generated scraping outputs, internal recipient lists, and third-party scraper adapters are intentionally excluded.
